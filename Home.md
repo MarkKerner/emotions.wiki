@@ -8,7 +8,7 @@
 * Javacript
 * AngularJS 
 * Microsoft Azure
-* võimalik, et lisandub mõni front-end teek.
+* võimalik, et lisandub mõni _front-end_ teek.
 
 ### Rollid:
 * Projekti juhiks ja peamiseks _front-end_ arendajaks on Mark, kelle poolt tuleb üleüldine nägemus lõpptootest. Projektijuhina tagab Mark sujuva koostöö meeskonnaliikmete ja erinevate tarkvarakihtide vahel. _Front-end_ arendajana üritab Mark võimalikult hästi ellu viia oma nägemuse dünaamilisest ning meeldivast kasutajakogemusest.
