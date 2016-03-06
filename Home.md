@@ -1,7 +1,7 @@
 ## Welcome to the feel wiki!
 
 ### Lisatud töövõtted & funktsionaalsused:
-II etapp: 
+[II etapp](https://github.com/MarkKerner/emotions/wiki/II-etapp) 
 
 ***
 
