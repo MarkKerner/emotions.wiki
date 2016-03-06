@@ -1,9 +1,10 @@
-### Welcome to the feel wiki!
+## Welcome to the feel wiki!
 
 ### Lisatud töövõtted & funktsionaalsused:
-II etapp:  
- * [testserver](http://emotions-sn.azurewebsites.net/)i ülesseadmine
- * [projektiplaan](https://github.com/MarkKerner/emotions/issues)
+II etapp: 
+
+***
+
 
 ### Tehnoloogiad, kodeerimiskeeled:
 * PHP
