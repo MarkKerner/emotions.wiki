@@ -1,4 +1,9 @@
-### Welcome to the Feel wiki!
+### Welcome to the feel wiki!
+
+### Lisatud töövõtted & funktsionaalsused:
+II etapp:  
+ * [testserver](http://emotions-sn.azurewebsites.net/)i ülesseadmine
+ * [projektiplaan](https://github.com/MarkKerner/emotions/issues)
 
 ### Tehnoloogiad, kodeerimiskeeled:
 * PHP
@@ -17,4 +22,3 @@
 
 Kuigi igal meeskonnaliikmel on enda kindlad vastutusalad, on meeskonnatöö tihedalt omavahel seotud ning meeskonnaliikmed võivad vabalt oma vastutusalalt kõrvale kalduda enesearenduse või parema toote huvides.
 Kokkusaamine toimub kindlasti iga nädal praktikumides. Üritame meeskonnaga leida tõsise, aga dünaamilise töötempo. Me ei pea oluliseks kramplikult praktikumivälisel ajal kokku saada, aga tõenäoliselt tuleb enne tähtaegu ette olukord, kus tuleb tõsisemalt arendusega tegelema hakata ja siis on kokkusaamised ilmselt paratamatud.
-
